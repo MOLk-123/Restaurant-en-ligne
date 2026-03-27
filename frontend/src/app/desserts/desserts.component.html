@@ -1,0 +1,31 @@
+<div class="desserts-container">
+    <h1 class="title">Catégorie : Dissert</h1>
+  
+    <!-- Chargement ou message d'erreur -->
+    <div *ngIf="isLoading" class="loading">Chargement des dissert...</div>
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+  
+    <!-- Liste des disserts -->
+    <div *ngIf="!isLoading && !errorMessage" class="desserts-list">
+      <div *ngFor="let desserts of desserts" class="desserts-item">
+        <img [src]="desserts.imageUrl" alt="{{ desserts.name }}" class="desserts-image">
+        
+        <div class="desserts-details">
+          <h2 class="desserts-name">{{ desserts.name }}</h2>
+          <p class="desserts-description">{{ desserts.description }}</p>
+          <span class="desserts-price">{{ desserts.price | currency: 'DT' }}</span>
+  
+          <!-- Affichage des étoiles d'évaluation -->
+          <div class="rating">
+            <span *ngFor="let star of [].constructor(5); let i = index">
+              <i class="fa fa-star" [ngClass]="{'filled': i < desserts.rating}"></i>
+            </span>
+          </div>
+          
+          <!-- Bouton Ajouter au panier -->
+          <button (click)="addToCart(desserts)" class="btn btn-success"  routerLink="/loginclient">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  

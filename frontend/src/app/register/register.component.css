@@ -1,0 +1,144 @@
+/* Global Styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #26183f;
+  color: #35264e;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container Settings */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* En-tête de la carte */
+.card-header {
+  background-color: #371041;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 20px;
+  border-radius: 12px 12px 0 0;
+}
+
+.card-body {
+  padding: 30px;
+  background: linear-gradient(135deg, #a87fb9, #ebdddc);
+  color: rgb(15, 11, 17);
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-control {
+  background-color: #f1e4e4;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  font-size: 16px;
+  width: 100%;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #8e44ad;
+  box-shadow: 0 0 8px rgba(142, 68, 173, 0.6);
+}
+
+label {
+  font-size: 16px;
+  color: #4b0452;
+  font-weight: bold;
+}
+
+/* Button Styles */
+button {
+  display: block; /* Permet le centrage avec margin auto */
+  margin: 20px auto; /* Centre le bouton horizontalement */
+  padding: 12px 20px; /* Espacement interne */
+  background-color: #8e44ad; /* Couleur de fond */
+  color: white; /* Couleur du texte */
+  font-size: 16px; /* Taille de police */
+  font-weight: bold; /* Texte en gras */
+  border: none; /* Supprime la bordure */
+  border-radius: 8px; /* Coins arrondis pour un aspect moderne */
+  cursor: pointer; /* Change le curseur au survol */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre pour donner de la profondeur */
+  transition: all 0.3s ease; /* Transition fluide pour les effets */
+}
+
+button:hover {
+  background-color: #2ecc71; /* Changement de couleur au survol du bouton "S'inscrire" (vert) */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Augmentation de l'ombre au survol */
+  transform: translateY(-2px); /* Légère élévation au survol */
+}
+
+button[type="reset"]:hover {
+  background-color: #e74c3c; /* Changement de couleur au survol du bouton "Annuler" (rouge) */
+}
+
+/* Image Styles */
+.centered-image-container {
+  position: relative;
+  height: 300px; /* Hauteur définie */
+  text-align: center;
+}
+
+.centered-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 766px) {
+  .col-md-6 {
+    margin-bottom: 20px;
+  }
+
+  /* Adjust image size for smaller screens */
+  .centered-image-container {
+    height: auto;
+    padding: 20px;
+  }
+
+  /* Ensure form fields take up full width */
+  .form-control {
+    font-size: 14px; /* Adjust font size */
+    padding: 12px; /* Adjust padding */
+  }
+
+  /* Adjust the card body padding for small screens */
+  .card-body {
+    padding: 20px;
+  }
+
+  /* Stack columns vertically */
+  .row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .col-md-6 {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  /* Adjust button padding and font size */
+  button {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+}

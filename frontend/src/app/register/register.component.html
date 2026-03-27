@@ -1,0 +1,89 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <!-- Formulaire -->
+    <div class="col-md-15">
+      <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white text-center">
+          <h1>Inscrivez-vous</h1>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="register()" #registerForm="ngForm">
+            <div class="col-md-15 text-center">
+              <img src="https://img.freepik.com/premium-vector/online-registration-sign-up-login-account-smartphone-app-user-interface-with-secure-password-mobile-application-ui-web-banner-access-cartoon-people-vector-illustration_2175-1077.jpg" 
+                   alt="Inscription" class="img-fluid rounded shadow-lg">
+            </div>
+
+            <br><br>
+            <div class="row">
+              <!-- Nom et Email -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="username">Nom:</label>
+                  <input type="text" class="form-control" id="username" name="username" [(ngModel)]="user.username" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="email">Email:</label>
+                  <input type="email" class="form-control" id="email" name="email" [(ngModel)]="user.email" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <!-- Mot de passe et Téléphone -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="password">Mot de passe:</label>
+                  <input type="password" class="form-control" id="password" name="password" [(ngModel)]="user.password" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="phone">Numéro de téléphone:</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" [(ngModel)]="user.phone" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <!-- Adresse et Photo -->
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="address">Adresse:</label>
+                  <input type="text" class="form-control" id="address" name="address" [(ngModel)]="user.address" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="role">Rôle:</label>
+                  <select class="form-control" id="role" name="role" [(ngModel)]="user.role" required>
+                    <option value="client">Client</option>
+                    <option value="livreur">Livreur</option>
+                  </select>
+                </div>
+              </div>
+
+            <div class="row">
+              <div class="col-md-11 " >
+                <div class="form-group">
+                  <label for="photo">Photo:</label>
+                  <input type="file" class="form-control" id="photo" name="photo" (change)="onFileChange($event)">
+                </div>
+              </div>
+            </div>
+              <!-- Rôle -->
+              
+            </div>
+
+            <!-- Boutons -->
+            <div class="d-flex justify-content-between">
+              <button class="btn btn-primary" type="submit">S'inscrire</button>
+              <button class="btn btn-secondary" type="reset">Annuler</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,36 @@
+<div class="entree-container">
+  <h1 class="title">Catégorie : Entrées</h1>
+
+  <!-- Chargement ou message d'erreur -->
+  <div *ngIf="isLoading" class="loading">Chargement des entrées...</div>
+  <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+
+  <!-- Liste des entrées -->
+  <div *ngIf="!isLoading && !errorMessage" class="entrees-list">
+    <div *ngFor="let entree of entrees" class="entree-item">
+      <!-- Image de l'entrée -->
+      <img [src]="entree.imageUrl" alt="{{ entree.name }}" class="entree-image">
+      
+      <div class="entree-details">
+        <!-- Nom de l'entrée -->
+        <h2 class="entree-name">{{ entree.name }}</h2>
+        
+        <!-- Description de l'entrée -->
+        <p class="entree-description">{{ entree.description }}</p>
+        
+        <!-- Prix de l'entrée -->
+        <span class="entree-price">{{ entree.price | currency: 'DT' }}</span>
+
+        <!-- Affichage des étoiles d'évaluation -->
+        <div class="rating">
+          <span *ngFor="let star of [].constructor(5); let i = index">
+            <i class="fa fa-star" [ngClass]="{'filled': i < entree.rating}"></i>
+          </span>
+        </div>
+        
+        <!-- Bouton Ajouter au panier -->
+        <button (click)="addToCart(entree)" class="btn btn-success" routerLink="/loginclient">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+</div>

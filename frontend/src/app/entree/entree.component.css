@@ -1,0 +1,159 @@
+/* Styles généraux */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Conteneur des entrées */
+.entree-container {
+  padding: 20px;
+  background-color: #f5eaea;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Titre de la page */
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #5a1f1f;
+}
+
+/* Message de chargement */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #6b2427;
+}
+
+/* Message d'erreur */
+.error {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ff4d4f;
+}
+
+/* Liste des entrées */
+.entrees-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Élément d'une entrée */
+.entree-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 220px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.entree-item:hover {
+  transform: scale(1.05);
+}
+
+/* Image d'une entrée */
+.entree-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Nom de l'entrée */
+.entree-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #351212;
+  margin-bottom: 8px;
+}
+
+/* Description de l'entrée */
+.entree-description {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Prix de l'entrée */
+.entree-price {
+  font-weight: bold;
+  color: #704639d7;
+  margin-top: 10px;
+}
+
+/* Section d'étoiles de notation */
+.rating {
+  margin-top: 10px;
+}
+
+.rating .fa-star {
+  color: #ddd; /* Gris clair pour les étoiles non remplies */
+  margin-right: 3px;
+  font-size: 1.2rem; /* Taille des étoiles */
+}
+
+.rating .fa-star.filled {
+  color: #ffd700; /* Or pour les étoiles remplies */
+}
+
+/* Bouton Ajouter au panier */
+.btn {
+  margin-top: 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #218838;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+/* Responsive design pour les petits écrans */
+@media (max-width: 768px) {
+  .entrees-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .entree-item {
+    width: 100%;
+  }
+
+  .entree-name {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .entrees-list {
+    grid-template-columns: 1fr;
+  }
+
+  .entree-name {
+    font-size: 1.1rem;
+  }
+}

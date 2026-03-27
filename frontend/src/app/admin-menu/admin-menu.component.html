@@ -1,0 +1,59 @@
+<div class="admin-container">
+  <h2>Gestion des plats</h2>
+
+  <form (ngSubmit)="addDish()">
+    <label>Nom :</label>
+    <input [(ngModel)]="newDish.name" name="name" required />
+
+    <label>Description :</label>
+    <textarea [(ngModel)]="newDish.description" name="description"></textarea>
+
+    <label>Prix :</label>
+    <input [(ngModel)]="newDish.price" name="price" type="number" required />
+
+    <label>Catégorie :</label>
+    <select [(ngModel)]="newDish.category" name="category" required>
+      <option value="Entree">Entrée</option>
+      <option value="Plat">Plat principal</option>
+      <option value="Dessert">Dessert</option>
+      <option value="Boisson">Boisson</option>
+    </select>
+
+    <label>Image (URL) :</label>
+    <input [(ngModel)]="newDish.imageUrl" name="imageUrl" />
+
+    <button type="submit">
+      {{ editingDish ? 'Mettre à jour' : 'Ajouter' }}
+    </button>
+    <button type="button" *ngIf="editingDish" (click)="cancelEdit()">Annuler</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Description</th>
+        <th>Prix</th>
+        <th>Catégorie</th>
+        <th>Image</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let dish of dishes">
+        <td>{{ dish.name }}</td>
+        <td>{{ dish.description }}</td>
+        <td>{{ dish.price }}</td>
+        <td>{{ dish.category }}</td>
+        <td><img [src]="dish.imageUrl" alt="{{ dish.name }}" width="50" /></td>
+        <td>
+          <!-- Bouton Modifier, déclenche l'édition du plat -->
+          <button (click)="editDish(dish)">Modifier</button>
+
+          <!-- Bouton Supprimer, déclenche la suppression du plat -->
+          <button (click)="deleteDish(dish._id)">Supprimer</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

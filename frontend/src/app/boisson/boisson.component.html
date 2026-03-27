@@ -1,0 +1,31 @@
+<div class="boisson-container">
+    <h1 class="title">Catégorie : Boisson</h1>
+  
+    <!-- Chargement ou message d'erreur -->
+    <div *ngIf="isLoading" class="loading">Chargement des boissons...</div>
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+  
+    <!-- Liste des boissons -->
+    <div *ngIf="!isLoading && !errorMessage" class="boisson-list">
+      <div *ngFor="let boisson of boisson" class="boisson-item">
+        <img [src]="boisson.imageUrl" alt="{{ boisson.name }}" class="boisson-image">
+        
+        <div class="boisson-details">
+          <h2 class="boisson-name">{{ boisson.name }}</h2>
+          <p class="boisson-description">{{ boisson.description }}</p>
+          <span class="boisson-price">{{ boisson.price | currency: 'DT' }}</span>
+  
+          <!-- Affichage des étoiles d'évaluation -->
+          <div class="rating">
+            <span *ngFor="let star of [].constructor(5); let i = index">
+              <i class="fa fa-star" [ngClass]="{'filled': i < boisson.rating}"></i>
+            </span>
+          </div>
+          
+          <!-- Bouton Ajouter au panier -->
+          <button (click)="addToCart(boisson)" class="btn btn-success"  routerLink="/loginclient">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  

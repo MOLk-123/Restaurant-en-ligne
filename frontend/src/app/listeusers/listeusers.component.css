@@ -1,0 +1,125 @@
+/* Global styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f8f1e4; /* Beige clair */
+  color: #4d2c2c; /* Couleur bordeaux sombre */
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  margin: auto;
+  padding: 20px;
+  max-width: 800px;
+  background-color: #fff; /* Blanc pour contraste */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #b26666; /* Légère touche bordeaux */
+}
+
+/* Header */
+h3 {
+  color: #4d2c2c;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+/* Image sous le titre */
+.text-center img {
+  margin: 10px 0;
+  border: 3px solid #b26666; /* Bordure bordeaux */
+  width: 400px; /* Largeur augmentée */
+  height: auto; /* Préserve les proportions de l'image */
+  border-radius: 0; /* Retrait de l'arrondi */
+}
+
+/* List group */
+.list-group {
+  margin-top: 20px;
+}
+
+/* List group item */
+.list-group-item {
+  background-color: #fdf7ef; /* Beige plus clair */
+  border: none;
+  border-bottom: 1px solid #e4c9c9; /* Séparateur doux */
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.list-group-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* User Info */
+.user-info strong {
+  color: #4d2c2c;
+}
+
+.user-info span {
+  font-weight: bold;
+}
+
+/* Text success/danger */
+.text-success {
+  color: #4caf50; /* Vert */
+}
+
+.text-danger {
+  color: #f44336; /* Rouge */
+}
+
+/* Buttons */
+.user-actions .btn {
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.user-actions .btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-success {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: #f44336;
+  border-color: #f44336;
+  color: #fff;
+}
+
+.btn-primary {
+  background-color: #4d2c2c;
+  border-color: #4d2c2c;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #b26666;
+  border-color: #b26666;
+  color: #fff;
+}
+
+/* No users alert */
+.alert-warning {
+  background-color: #ffe4c4;
+  border: 1px solid #f3d9c3;
+  color: #4d2c2c;
+  font-size: 1rem;
+}
+
+/* Back button */
+button.btn-secondary {
+  margin-top: 20px;
+  font-size: 1rem;
+}

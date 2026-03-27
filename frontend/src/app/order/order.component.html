@@ -1,0 +1,125 @@
+<div class="order-container">
+  <h1>Passer une commande</h1>
+
+  <!-- Informations du client (connecté) -->
+  <div class="customer-info">
+    <h3>Informations de votre compte</h3>
+    <div><strong>Nom : </strong>{{ customerName }}</div>
+    <div><strong>Téléphone : </strong>{{ customerPhone }}</div>
+    <div><strong>Adresse : </strong>{{ customerAddress }}</div>
+  </div>
+
+  <!-- Formulaire de commande -->
+  <div class="form-group">
+    <label for="customerName">Nom du client :</label>
+    <input
+      type="text"
+      id="customerName"
+      class="form-control"
+      [(ngModel)]="customerName"
+      placeholder="Entrez votre nom"
+    />
+  </div>
+  <div class="form-group">
+    <label for="customerPhone">Numéro de téléphone</label>
+    <input
+      type="text"
+      id="customerPhone"
+      [(ngModel)]="customerPhone"
+      name="customerPhone"
+      required
+    />
+  </div>
+  <div class="form-group">
+    <label for="customerAddress">Adresse</label>
+    <input
+      type="text"
+      id="customerAddress"
+      [(ngModel)]="customerAddress"
+      name="customerAddress"
+      required
+    />
+  </div>
+
+  <!-- Liste des plats -->
+  <div *ngIf="dishes.length > 0" class="dishes-list">
+    <div *ngFor="let dish of dishes" class="dish-item">
+      <img [src]="dish.imageUrl" alt="{{ dish.name }}" class="dish-image" />
+      <div class="dish-details">
+        <h3>{{ dish.name }}</h3>
+        <p>{{ dish.description }}</p>
+        <span class="price">{{ dish.price | currency: 'DT' }}</span>
+        <div class="quantity">
+          <input
+            type="number"
+            min="1"
+            [(ngModel)]="dishQuantity[dish._id]"
+            [ngModelOptions]="{ standalone: true }"
+            placeholder="Quantité"
+          />
+          <button
+            class="btn btn-primary"
+            (click)="addDishToOrder(dish._id, dishQuantity[dish._id] || 1)"
+          >
+            Ajouter au panier
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Affichage des plats dans le panier -->
+  <div *ngIf="selectedDishes.length > 0" class="order-summary">
+    <h2>Votre commande</h2>
+    <ul>
+      <li *ngFor="let item of selectedDishes">
+        <span>
+          {{ getDishName(item.dishId) }} - {{ item.quantity }} x
+          {{ getDishPrice(item.dishId) | currency: 'DT' }}
+        </span>
+        <button
+          (click)="removeDishFromOrder(item.dishId)"
+          class="btn btn-danger btn-sm"
+        >
+          Supprimer
+        </button>
+      </li>
+    </ul>
+    <div class="total">
+      <strong>Total : {{ totalPrice + deliveryFee | currency: 'DT' }}</strong>
+    </div>
+
+    <!-- Frais de livraison -->
+    <div class="delivery-fee">
+      <strong>Frais de livraison : 4 DT</strong>
+    </div>
+
+    <!-- Méthode de paiement -->
+    <div class="payment-method">
+      <label>
+        <input type="radio" [(ngModel)]="paymentMethod" value="card" />
+        Paiement par carte
+      </label>
+      <label>
+        <input type="radio" [(ngModel)]="paymentMethod" value="cash" />
+        Paiement en espèces
+      </label>
+    </div>
+
+    <button class="btn btn-success" (click)="placeOrder()">
+      Passer la commande
+    </button>
+  </div>
+
+  <!-- Bouton pour donner un avis -->
+  <div class="feedback-button">
+    <button class="btn btn-info" (click)="goToFeedback()">
+      Donner un avis
+    </button>
+  </div>
+
+  <!-- Message si la liste des plats est vide -->
+  <div *ngIf="dishes.length === 0" class="loading">
+    Chargement des plats...
+  </div>
+</div>

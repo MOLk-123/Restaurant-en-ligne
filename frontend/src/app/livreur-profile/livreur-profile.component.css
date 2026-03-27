@@ -1,0 +1,73 @@
+/* Style de base pour l'espace livreur */
+.livreur-container {
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+  
+  .livreur-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .livreur-title {
+    text-align: center;
+    font-size: 24px;
+    padding: 10px 0;
+    color: #333;
+  }
+  
+  .livreur-image-cell {
+    width: 180px;
+    padding-right: 0px;
+  }
+  
+  .livreur-logo {
+    width: 100%;
+    border-radius: 50%;
+  }
+  
+  .livreur-form {
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background-color: #6680a4;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+  
+  button:disabled {
+    background-color: #ddd;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  

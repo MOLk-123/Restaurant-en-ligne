@@ -1,0 +1,99 @@
+/* Style global */
+.admin-container {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: #444;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .admin-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .admin-title {
+    font-size: 2.5rem;
+    color: #4a4a8a;
+    padding: 20px 0;
+  }
+  
+  .admin-image-cell {
+    width: 40%;
+    text-align: center;
+    vertical-align: middle;
+  }
+  
+  .admin-logo {
+    max-width: 250px; /* Augmente la taille de l'image */
+    border-radius: 500%;
+    border: 3px solid #4a4a8a; /* Légèrement plus épais pour un meilleur rendu */
+    padding: 10px; /* Augmente l'espace autour de l'image */
+  }
+  
+  
+  /* Formulaire */
+  .admin-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .form-group {
+    display: flex;
+    justify-content: flex-start;
+  }
+  
+  /* Boutons */
+  .admin-button {
+    background: linear-gradient(135deg, #4a4a8a, #6b8db8);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.3s;
+    width: 100%;
+    text-align: left;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .admin-button i {
+    margin-right: 10px;
+  }
+  
+  .admin-button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #6b8db8, #4a4a8a);
+  }
+  
+  /* Bouton de déconnexion */
+  .logout-button {
+    background-color: #d9534f;
+  }
+  
+  .logout-button:hover {
+    background-color: #c9302c;
+  }
+  
+  /* Responsivité */
+  @media (max-width: 768px) {
+    .admin-logo {
+      max-width: 80px;
+    }
+  
+    .admin-title {
+      font-size: 1.8rem;
+    }
+  
+    .admin-button {
+      font-size: 1rem;
+      padding: 10px 15px;
+    }
+  }
+  

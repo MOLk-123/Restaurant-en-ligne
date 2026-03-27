@@ -1,0 +1,124 @@
+/* Styles globaux */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #dad3cf; /* beige clair */
+  color: #af9978; /* couleur de texte foncée mais douce */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #7a2e2e; /* couleur terre sombre */
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+header h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #bfa990; /* couleur beige doux */
+  margin: 10px auto;
+}
+
+header p.slogan {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #6d5c48; /* marron moyen */
+  margin-top: 10px;
+}
+
+/* Catégories */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  justify-items: center;
+  margin-bottom: 40px;
+}
+
+.category {
+  background-color: #632030;
+  border-radius: 12px; /* coins arrondis */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 280px; /* Agrandir les boîtes */
+  height: 380px; /* Hauteur augmentée pour donner plus d'espace */
+  border: 3px solid #7a2e2e; /* Ajouter une bordure de couleur terre sombre */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category:hover {
+  transform: translateY(-15px); /* Légère élévation au survol */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.category img {
+  width: 100%;
+  height: 90%; /* L'image occupe maintenant 90% de la hauteur du ticket */
+  object-fit: cover;
+}
+
+.category h2 {
+  font-size: 1.7rem; /* Augmenter la taille du titre */
+  color: #4e4b46; /* couleur de terre sombre */
+  text-align: center;
+  padding: 10px; /* Réduire l'espace autour du titre */
+  background-color: #bfa990; /* beige doux */
+  color: white;
+  margin: 0;
+  letter-spacing: 1px;
+  font-weight: bold;
+  height: 10%; /* Réduire la hauteur du titre */
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 20px;
+  padding: 9px 0;
+  background-color: #7a2e2e; /* couleur terre sombre */
+  color: white;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}

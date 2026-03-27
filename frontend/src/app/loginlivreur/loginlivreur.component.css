@@ -1,0 +1,159 @@
+/* Style global */
+body {
+  background-color: #f5f5dc; /* Beige clair */
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #4d4d33; /* Gris foncé */
+}
+
+/* Conteneur principal */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 10px;
+  background: #e9d5b7; /* Fond blanc */
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animation d'entrée */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(10px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* En-tête de la carte */
+.card-header {
+  background-color: #c0ac93; /* Beige foncé */
+  color: #ffffff; /* Texte blanc */
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Corps de la carte */
+.card-body {
+  background-color: #ffffff;
+  padding: 15px;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  color: #4d4d33; /* Gris foncé */
+}
+
+/* Formulaire */
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #a18867; /* Brun clair */
+  margin-bottom: 3px;
+  display: block;
+}
+
+.form-control {
+  border: 2px solid #d1ba92; /* Beige clair */
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #dacab9; /* Beige foncé */
+  box-shadow: 0 0 4px rgba(194, 168, 138, 0.3);
+}
+
+/* Bouton */
+.btn-primary {
+  background-color: #a18867; /* Brun clair */
+  border: none;
+  color: #ffffff;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-primary:hover {
+  background-color: #d4b796; /* Brun plus foncé */
+  transform: translateY(-2px);
+}
+
+/* Liens */
+.text-center p {
+  font-size: 0.8rem;
+  color: #7c6f54; /* Brun doux */
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.text-primary {
+  color: #7c6f54;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.text-primary:hover {
+  color: #5d4e3b;
+}
+
+/* Liens dans text-center */
+.text-center a {
+  color: #a18867; /* Brun clair */
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.text-center a:hover {
+  color: #8f7353; /* Brun foncé */
+  text-decoration: underline;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .container {
+      margin-top: 30px;
+      padding: 8px;
+  }
+
+  .card-header {
+      font-size: 1.2rem;
+      padding: 8px;
+  }
+
+  .form-group label,
+  .form-control {
+      font-size: 0.8rem;
+  }
+
+  .btn-primary {
+      font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,98 @@
+<div class="client-container">
+    <table class="client-table">
+      <tr>
+        <th colspan="2" class="client-title">
+          Espace Client
+          <br>
+          <h4>Bienvenue cher Client 😊❤️</h4>
+        </th>
+      </tr>
+      <tr>
+        <td class="client-image-cell">
+          <img
+            src="https://media.licdn.com/dms/image/v2/D4D03AQEPe2gRm9yj-w/profile-displayphoto-shrink_800_800/B4DZOntEdMHYAg-/0/1733685432888?e=1740009600&v=beta&t=fVA0ZWaYR52V0aZ5RR_BGfAqmjxXrNmsqlLJm1Eo1Hs"
+            alt="Logo Client"
+            class="client-logo"
+            width="300"
+            height="auto"
+          />
+        </td>
+        <td>
+          <form class="client-form" (ngSubmit)="onSubmit()" #profileForm="ngForm">
+            <div class="form-group">
+              <label for="firstName">Prénom:</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                [(ngModel)]="client.firstName"
+                required
+                #firstName="ngModel"
+              />
+              <div *ngIf="firstName.invalid && firstName.touched" class="error">
+                Prénom est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="lastName">Nom:</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                [(ngModel)]="client.lastName"
+                required
+                #lastName="ngModel"
+              />
+              <div *ngIf="lastName.invalid && lastName.touched" class="error">
+                Nom est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                [(ngModel)]="client.email"
+                required
+                #email="ngModel"
+              />
+              <div *ngIf="email.invalid && email.touched" class="error">
+                Email est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="phone">Numéro de téléphone:</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                [(ngModel)]="client.phone"
+                required
+                #phone="ngModel"
+              />
+              <div *ngIf="phone.invalid && phone.touched" class="error">
+                Numéro de téléphone est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <button type="submit" class="client-button" [disabled]="profileForm.invalid">
+                <i class="fas fa-save"></i> Sauvegarder les modifications
+              </button>
+            </div>
+          </form>
+  
+          <div class="form-group">
+            <button type="button" class="client-button" (click)="goBack()">
+              <i class="fas fa-arrow-left"></i> Retour à l'espace client
+            </button>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  

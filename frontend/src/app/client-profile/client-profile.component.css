@@ -1,0 +1,79 @@
+/* Style de base pour le profil client */
+.client-container {
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+  
+  .client-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .client-title {
+    text-align: center;
+    font-size: 24px;
+    padding: 10px 0;
+    color: #333;
+  }
+  
+  .client-image-cell {
+    width: 150px;
+    padding-right: 20px;
+  }
+  
+  .client-logo {
+    width: 100%;
+    border-radius: 50%;
+  }
+  
+  .client-form {
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  
+  .client-button {
+    background-color: #6680a4;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+  }
+  
+  .client-button:hover {
+    background-color: #dfd2c0;
+  }
+  
+  .client-button:disabled {
+    background-color: #b5b5b5;
+    cursor: not-allowed;
+  }
+  

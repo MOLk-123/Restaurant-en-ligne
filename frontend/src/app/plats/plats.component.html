@@ -1,0 +1,31 @@
+<div class="plats-container">
+    <h1 class="title">Catégorie : Plats</h1>
+  
+    <!-- Chargement ou message d'erreur -->
+    <div *ngIf="isLoading" class="loading">Chargement des plats...</div>
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+  
+    <!-- Liste des plats -->
+    <div *ngIf="!isLoading && !errorMessage" class="plats-list">
+      <div *ngFor="let plats of plats" class="plats-item">
+        <img [src]="plats.imageUrl" alt="{{ plats.name }}" class="plats-image">
+        
+        <div class="plats-details">
+          <h2 class="plats-name">{{ plats.name }}</h2>
+          <p class="plats-description">{{ plats.description }}</p>
+          <span class="plats-price">{{ plats.price | currency: 'DT' }}</span>
+  
+          <!-- Affichage des étoiles d'évaluation -->
+          <div class="rating">
+            <span *ngFor="let star of [].constructor(5); let i = index">
+              <i class="fa fa-star" [ngClass]="{'filled': i < plats.rating}"></i>
+            </span>
+          </div>
+          
+          <!-- Bouton Ajouter au panier -->
+          <button (click)="addToCart(plats)" class="btn btn-success"  routerLink="/loginclient">Ajouter au panier</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  

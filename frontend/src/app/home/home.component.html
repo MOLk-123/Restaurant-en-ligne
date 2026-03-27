@@ -1,0 +1,163 @@
+<head>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  
+</head>
+
+<!-- Barre de navigation -->
+<div class="navbar-container">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg">
+      <a class="navbar-brand" routerLink="/home">
+        <span class="material-icons">home</span> MK_Delice
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link scroll-to" href="#about">
+              <span class="material-icons">info</span> À propos
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/menu">
+              <span class="material-icons">restaurant_menu</span> Menu
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link scroll-to" href="#espace">
+              <span class="material-icons">person</span> Mon espace
+            </a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link scroll-to" href="#contact">
+              <span class="material-icons">contact_mail</span> Nous contacter
+            </a>
+          </li>
+         
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- Vidéo -->
+<div class="video-container">
+  <video width="100%" height="auto" autoplay>
+    <source src="../../assets/vd.mp4" type="video/mp4" >
+    Votre navigateur ne supporte pas la lecture de vidéos.
+  </video>
+</div>
+
+<!-- Espaces -->
+<!-- Espace -->
+ <h3><u>Mon espace </u></h3>
+<div id="espace" class="espace-container">
+  <div class="espace-item">
+    <a class="nav-link" routerLink="/login">
+      <div class="espace-circle">
+        <img src="https://img.freepik.com/photos-gratuite/jeune-homme-affaires-prospere-assis-lieu-travail-fond-bureau_176420-5282.jpg?t=st=1733605760~exp=1733609360~hmac=83927f111e442636793c12480ef69d228792b0257e616d5ddfdd9256a62e4317&w=740" alt="Espace Admin">
+      </div>
+      <p>Espace Admin</p>
+    </a>
+  </div>
+  <div class="espace-item">
+    <a class="nav-link" routerLink="/loginclient">
+      <div class="espace-circle">
+        <img src="https://www.guest-suite.com/hubfs/2024_GUEST_SUITE/Images/Blog/Image%20header%20article/Questionnaire%20satisfaction/satisfaction-client-definition-enjeux_2x.webp" alt="Espace Client">
+      </div>
+      <p>Espace Client</p>
+    </a>
+  </div>
+  <div class="espace-item">
+    <a class="nav-link" routerLink="/loginlivreur">
+      <div class="espace-circle">
+        <img src="https://img.freepik.com/photos-gratuite/vue-dessus-coursier-travailleur-masque-medical-portant-chapeau-assis-scooter-tenant-document-fond-peche-pastel_179666-41295.jpg?t=st=1733605914~exp=1733609514~hmac=961b3b22e1ba8bb35564cd43ac555f9373db2c8c46a72f3f86e1c9435d9bbf7e&w=740" alt="Espace Livreur">
+      </div>
+      <p>Espace Livreur</p>
+    </a>
+  </div>
+</div>
+
+<!-- Sections -->
+<div id="about" class="section about-section">
+  <h3>À propos de notre restaurant</h3>
+  <p>
+    Depuis sa création en 1990, notre restaurant s’est engagé à offrir une expérience culinaire unique et mémorable. Situé idéalement au cœur de la ville, il est devenu une adresse incontournable pour les amateurs de bonne cuisine. Nos plats, soigneusement préparés avec des ingrédients frais, locaux et de qualité supérieure, reflètent notre passion pour les saveurs authentiques. Que ce soit pour un dîner en famille, une sortie entre amis, ou une occasion spéciale, nous vous accueillons dans une ambiance chaleureuse et conviviale, où chaque bouchée raconte une histoire de goût et de tradition.
+  </p>
+  <img src="https://graphicsfamily.com/wp-content/uploads/edd/2021/07/Restaurant-Logo-Design-Template-scaled.jpg" alt="Logo" class="logo-image" />
+</div>
+
+<!-- Contact -->
+<!-- Section contact -->
+<div class="contact-section">
+  <table class="contact-table">
+    <!-- Première ligne : Titre et ligne sous le titre -->
+    <tr>
+      <td colspan="2" class="contact-title">
+        <h1><i>Nous contacter</i></h1>
+        <u class="underline"></u>
+      </td>
+    </tr>
+    
+    <!-- Deuxième ligne : Message -->
+    <tr>
+      <td colspan="2" class="contact-message">
+        <p>" Bienvenue 😊 Si vous avez des questions, n'hésitez pas à nous contacter par email ou par téléphone. Nous serons ravis de vous répondre dans les plus brefs délais et de vous apporter toute l'aide nécessaire !"</p>
+      </td>
+    </tr>
+
+    <!-- Troisième ligne : Admin dans la première colonne et autres informations dans la deuxième colonne -->
+    <tr>
+      <td class="admin-info">
+        <img src="https://media.licdn.com/dms/image/v2/D4D03AQG09xz_inMJ7g/profile-displayphoto-shrink_200_200/B4DZOdDhLRHcAY-/0/1733506767586?e=1738800000&v=beta&t=PnWj4G2DP5P1lhd-pOJGIrVPLUe6mg5auHdYSJC5ncg" alt="Admin" class="admin-image" />
+        <div class="admin-details">
+          <h4>Admin : M.Khemir</h4>
+          <p><i class="fa fa-envelope"></i> molkkhemir&#64;gmail.com</p>
+          <p><i class="fa fa-phone"></i> +216 90369446</p>
+        </div>
+      </td>
+      <td class="contact-info">
+        <ul>
+          <li><i class="fa fa-map-marker-alt"></i> 123 Rue des Saveurs, 8070 Korba, Nabeul</li><br>
+          <li><i class="fa fa-phone"></i> 73225778</li><br>
+          <li><i class="fa fa-mobile-alt"></i> +216 98534456</li><br>
+          <li><i class="fab fa-whatsapp"></i> +216 90369446</li><br>
+          <li><i class="fa fa-envelope"></i><a href="mailto:khmirmolk@gmail.com">khmirmolk&#64;gmail.com</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br><br>
+<!-- Nos Horaires -->
+<div id="horaires" class="section horaires-section">
+  <h3>Nos Horaires</h3>
+  <div class="horaires-container">
+    <div class="jour">Lundi<br><span>8h - 23h</span></div>
+    <div class="jour">Mardi<br><span>8h - 23h</span></div>
+    <div class="jour">Mercredi<br><span>8h - 23h</span></div>
+    <div class="jour">Jeudi<br><span>8h - 23h</span></div>
+    <div class="jour">Vendredi<br><span>8h - 23h</span></div>
+    <div class="jour">Samedi<br><span>8h - 23h</span></div>
+    <div class="jour closed">Dimanche<br><span>Fermé</span></div>
+  </div>
+</div>
+<br>
+
+<!-- Footer -->
+<footer class="footer-section">
+  <p>&copy; 2024 MK_Delice. Tous droits réservés.</p>
+</footer>

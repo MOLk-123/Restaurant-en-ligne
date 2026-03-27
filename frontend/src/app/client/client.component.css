@@ -1,0 +1,70 @@
+.client-container {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .client-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .client-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .client-title h4 {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .client-image-cell {
+    text-align: center;
+  }
+  
+  .client-logo {
+    border-radius: 10px;
+  }
+  
+  .client-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .client-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 10px;
+    transition: background-color 0.3s;
+  }
+  
+  .client-button i {
+    font-size: 18px;
+  }
+  
+  .client-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .logout-button {
+    background-color: #dc3545;
+  }
+  
+  .logout-button:hover {
+    background-color: #b02a37;
+  }
+  

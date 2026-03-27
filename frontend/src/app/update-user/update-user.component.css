@@ -1,0 +1,103 @@
+/* Global styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f7f4f0; /* Fond beige clair */
+  color: #4d2c2c; /* Texte couleur bordeaux foncé */
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff; /* Fond blanc */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0d4cc;
+}
+
+/* Header */
+h3.text-center {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #4d2c2c;
+  margin-bottom: 20px;
+}
+
+/* Form */
+form {
+  margin-top: 20px;
+}
+
+/* Form group */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Label */
+label {
+  display: block;
+  font-size: 1rem;
+  color: #4d2c2c;
+  margin-bottom: 5px;
+}
+
+/* Input fields */
+input.form-control {
+  width: 100%;
+  padding: 10px;
+  font-size: 0.9rem;
+  border: 1px solid #d3c6b8;
+  border-radius: 6px;
+  background-color: #fdfdfd;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input.form-control:focus {
+  border-color: #b26666; /* Couleur bordeaux */
+  box-shadow: 0 0 5px rgba(178, 102, 102, 0.5);
+  outline: none;
+}
+
+/* Validation messages */
+.text-danger {
+  font-size: 0.85rem;
+  color: #e74c3c; /* Rouge */
+  margin-top: 5px;
+}
+
+/* Button */
+button.btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #4d2c2c; /* Bordeaux */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button.btn:hover {
+  background-color: #b26666;
+  transform: translateY(-3px);
+}
+
+button.btn:disabled {
+  background-color: #d3c6b8;
+  cursor: not-allowed;
+}
+
+/* Error message */
+.alert-danger {
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #ffffff;
+  background-color: #e74c3c;
+  border-radius: 6px;
+  margin-top: 15px;
+}

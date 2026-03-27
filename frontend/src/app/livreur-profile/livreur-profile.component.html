@@ -1,0 +1,98 @@
+<div class="livreur-container">
+    <table class="livreur-table">
+      <tr>
+        <th colspan="2" class="livreur-title">
+          Espace Livreur
+          <br>
+          <h4>Bienvenue cher Adam 🚴‍♂️📦</h4>
+        </th>
+      </tr>
+      <tr>
+        <td class="livreur-image-cell">
+          <img
+            src="https://mecaluxfr.cdnwm.com/documents/20128/506456/M22P2+prueba-entrega-electronica.jpg/f74439e6-5b84-e5d4-f34b-28912482f807?t=1660120619322&e=jpg"
+            alt="Logo livreur"
+            class="livreur-logo"
+            width="300"
+            height="auto"
+          />
+        </td>
+        <td>
+          <form class="livreur-form" (ngSubmit)="onSubmit()" #profileForm="ngForm">
+            <div class="form-group">
+              <label for="firstName">Prénom:</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                [(ngModel)]="livreur.firstName"
+                required
+                #firstName="ngModel"
+              />
+              <div *ngIf="firstName.invalid && firstName.touched" class="error">
+                Prénom est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="lastName">Nom:</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                [(ngModel)]="livreur.lastName"
+                required
+                #lastName="ngModel"
+              />
+              <div *ngIf="lastName.invalid && lastName.touched" class="error">
+                Nom est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                [(ngModel)]="livreur.email"
+                required
+                #email="ngModel"
+              />
+              <div *ngIf="email.invalid && email.touched" class="error">
+                Email est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <label for="phone">Numéro de téléphone:</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                [(ngModel)]="livreur.phone"
+                required
+                #phone="ngModel"
+              />
+              <div *ngIf="phone.invalid && phone.touched" class="error">
+                Numéro de téléphone est requis.
+              </div>
+            </div>
+  
+            <div class="form-group">
+              <button type="submit" class="livreur-button" [disabled]="profileForm.invalid">
+                <i class="fas fa-save"></i> Sauvegarder les modifications
+              </button>
+            </div>
+          </form>
+  
+          <div class="form-group">
+            <button type="button" livreur="livreur-button" (click)="goBack()">
+              <i class="fas fa-arrow-left"></i> Retour à l'espace livreur
+            </button>
+          </div>
+        </td>
+      </tr>
+    </table>
+  </div>
+  

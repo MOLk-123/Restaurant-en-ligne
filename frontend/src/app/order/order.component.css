@@ -1,0 +1,133 @@
+/* Conteneur principal de la commande */
+.order-container {
+  padding: 30px;
+  background-color: #f8f8f8;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Titre principal */
+.order-container h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Informations du client */
+.customer-info {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.customer-info h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.customer-info div {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+/* Formulaire de commande */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dishes-list {
+  margin-bottom: 20px;
+}
+
+.dish-item {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.dish-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.dish-details {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.dish-details h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.dish-details .price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+/* Panier et résumé de commande */
+.order-summary {
+  margin-top: 30px;
+}
+
+.order-summary h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.order-summary ul {
+  list-style: none;
+  padding: 0;
+}
+
+.order-summary li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.order-summary .total {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: right;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}

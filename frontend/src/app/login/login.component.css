@@ -1,0 +1,159 @@
+/* Style global */
+body {
+  background-color: #9da6bb; /* Gris clair */
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #3c3f44; /* Gris sombre */
+}
+
+/* Conteneur principal */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #b5baca; /* Fond blanc */
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(82, 12, 92, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animation d'entrée */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(10px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(71, 16, 82, 0.15);
+}
+
+/* En-tête de la carte */
+.card-header {
+  background-color: #4f6985; /* Bleu gris */
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Corps de la carte */
+.card-body {
+  background-color: #f9fcff;
+  padding: 15px;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  color: #e3eaf1;
+}
+
+/* Formulaire */
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #5b6d7e; /* Bleu clair */
+  margin-bottom: 5px;
+  display: block;
+}
+
+.form-control {
+  border: 2px solid #a1c2d1; /* Bleu clair */
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #6c88a0; /* Bleu moyen */
+  box-shadow: 0 0 4px rgba(102, 139, 169, 0.3);
+}
+
+/* Bouton */
+.btn-primary {
+  background-color: #4a6b8c; /* Bleu gris */
+  border: none;
+  color: #ffffff;
+  padding: 8px 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-primary:hover {
+  background-color: #5b7e92; /* Bleu plus clair */
+  transform: translateY(-2px);
+}
+
+/* Liens */
+.text-center p {
+  font-size: 0.8rem;
+  color: #224d79; /* Bleu gris */
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.text-primary {
+  color: #4a6b8c; /* Bleu gris */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.text-primary:hover {
+  color: #6c88a0; /* Bleu moyen */
+}
+
+/* Liens dans text-center */
+.text-center a {
+  color: #85a4c4; /* Bleu gris */
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.text-center a:hover {
+  color: #5b7e92; /* Bleu plus clair */
+  text-decoration: underline;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .container {
+      margin-top: 30px;
+      padding: 8px;
+  }
+
+  .card-header {
+      font-size: 1.2rem;
+      padding: 8px;
+  }
+
+  .form-group label,
+  .form-control {
+      font-size: 0.8rem;
+  }
+
+  .btn-primary {
+      font-size: 0.85rem;
+  }
+}

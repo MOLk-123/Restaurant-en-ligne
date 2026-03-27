@@ -1,0 +1,159 @@
+/* Style global */
+body {
+    background-color: #c3b2cc; /* Beige clair */
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #93709c; /* Bleu sombre */
+}
+
+/* Conteneur principal */
+.container {
+    max-width: 700px; /* Largeur inchangée */
+    margin: 50px auto; /* Réduction importante de la marge verticale */
+    padding: 10px; /* Padding vertical réduit */
+    background: #e5c5e9; /* Fond blanc pour contraste */
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(82, 12, 92, 0.1);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animation d'entrée */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Moins de décalage vertical */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(71, 16, 82, 0.15);
+}
+
+/* En-tête de la carte */
+.card-header {
+    background-color: #704c92; /* Violet */
+    color: #ffffff; /* Texte blanc */
+    font-size: 1.5rem; /* Taille du texte réduite */
+    font-weight: bold;
+    text-align: center;
+    padding: 10px; /* Réduction importante du padding */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Corps de la carte */
+.card-body {
+    background-color: #ffffff;
+    padding: 15px; /* Réduction importante du padding */
+    font-size: 0.9rem; /* Taille du texte réduite */
+    line-height: 1.3; /* Réduction de l'interligne */
+    color: #300e3d;
+}
+
+/* Formulaire */
+.form-group label {
+    font-size: 0.9rem; /* Taille réduite */
+    font-weight: bold;
+    color: #7a466d;
+    margin-bottom: 3px; /* Réduction de l'espace sous le label */
+    display: block;
+}
+
+.form-control {
+    border: 2px solid #c48edd;
+    border-radius: 8px;
+    padding: 8px; /* Padding vertical réduit */
+    font-size: 0.9rem; /* Taille réduite */
+    margin-top: 5px; /* Réduction de l'espacement vertical */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #b881ae; /* Accent beige */
+    box-shadow: 0 0 4px rgba(255, 204, 153, 0.3);
+}
+
+/* Bouton */
+.btn-primary {
+    background-color: #452047; /* Violet foncé */
+    border: none;
+    color: #ffffff;
+    padding: 8px 12px; /* Réduction importante du padding */
+    font-size: 0.9rem; /* Taille du texte réduite */
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background-color: #773c6d; /* Violet plus foncé */
+    transform: translateY(-2px);
+}
+
+/* Liens */
+.text-center p {
+    font-size: 0.8rem; /* Taille du texte réduite */
+    color: #4b1350;
+    margin-top: 10px; /* Espacement réduit */
+    margin-bottom: 5px; /* Espacement réduit */
+}
+
+.text-primary {
+    color: #4b1350;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.text-primary:hover {
+    color: #4b1350;
+}
+
+/* Liens dans text-center */
+.text-center a {
+    color: #c94ae2; /* Violet clair */
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 0.85rem; /* Réduction de la taille */
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.text-center a:hover {
+    color: #a62fbf; /* Violet plus foncé */
+    text-decoration: underline;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .container {
+        margin-top: 30px; /* Réduction de la marge verticale */
+        padding: 8px; /* Padding réduit */
+    }
+
+    .card-header {
+        font-size: 1.2rem; /* Taille réduite */
+        padding: 8px; /* Padding réduit */
+    }
+
+    .form-group label,
+    .form-control {
+        font-size: 0.8rem;
+    }
+
+    .btn-primary {
+        font-size: 0.85rem; /* Taille réduite */
+    }
+}
